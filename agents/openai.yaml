@@ -1,0 +1,6 @@
+interface:
+  display_name: "文件交付检查"
+  short_description: "交付前逐一验证本地文件、最终链接与真实路径，并提供备用目录"
+  default_prompt: "请用 $file-delivery-check 核对本次生成的本地文件，给出已验证的链接和备用目录。"
+policy:
+  allow_implicit_invocation: true
